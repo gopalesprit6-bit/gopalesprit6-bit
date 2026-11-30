@@ -4,7 +4,8 @@ import re
 import urllib.request
 
 USERNAME = os.environ.get("PROFILE_USERNAME", "gopalesprit6-bit")
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TOKEN = os.environ.get("PROJECTS_TOKEN", "") or os.environ.get("GITHUB_TOKEN", "")
+HAS_PAT = bool(os.environ.get("PROJECTS_TOKEN", ""))
 README = "README.md"
 START = "<!-- AUTO-PROJECTS:START -->"
 END = "<!-- AUTO-PROJECTS:END -->"
@@ -22,7 +23,11 @@ EMOJI_BY_LANGUAGE = {
 
 
 def fetch_repos():
-    url = f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=pushed"
+    if HAS_PAT:
+        # Personal token: sees every repo, public and private
+        url = "https://api.github.com/user/repos?visibility=all&per_page=100&sort=pushed"
+    else:
+        url = f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=pushed"
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json"})
     if TOKEN:
         req.add_header("Authorization", f"Bearer {TOKEN}")
@@ -39,6 +44,9 @@ def row_for(repo):
     text = (name + " " + desc).lower()
     if "security" in text or "owasp" in text:
         emoji = "🛡️"
+    if repo.get("private"):
+        # Private repos are listed by name only - no link, it would not open for visitors
+        return f"| 🔒 **{name}** | {desc} | {lang} · Private |"
     return f"| {emoji} **[{name}]({repo['html_url']})** | {desc} | {lang} |"
 
 
@@ -50,8 +58,6 @@ def main():
             continue  # the profile repo itself
         if repo.get("fork"):
             continue
-        if repo.get("private"):
-            continue  # public profile only lists public projects
         rows.append(row_for(repo))
 
     block = START + "\n" + "\n".join(rows) + "\n" + END
