@@ -8,7 +8,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOPAL%20KUMAR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/gopalesprit6-bit">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+PDFKaro+%E2%80%94+24%2B+PDF+Tools+%F0%9F%9A%80;DSA+in+Python+%7C+Networking+%7C+GATE+Focused;Chandigarh+University+%7C+Batch+2025%E2%80%932029+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+Projects+%26+Learning+in+Public+%F0%9F%9A%80;DSA+in+Python+%7C+Networking+%7C+GATE+Focused;Chandigarh+University+%7C+Batch+2025%E2%80%932029+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -33,14 +33,14 @@ name: Gopal Kumar
 degree: B.E. (Hons) CSE — Cybersecurity (2025–2029)
 university: Chandigarh University, Mohali, Punjab
 batch: 2025–2029 | Building, breaking & securing things
-flagship_project: PDFKaro — 24+ online PDF tools (pdfkaro.app)
+focus: Cybersecurity, core CS and building real-world projects
 preparing_for: [ University Exams, Internships, GATE CS & IT ]
 ask_me_about: [ Python, Networking, DBMS, GATE CS subjects ]
 fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & editing, all AI 🎵"
 ```
 
 - 🔐 **Cybersecurity student** who loves understanding how systems break — so I can build them stronger
-- 🚀 **Builder of PDFKaro** — a full PDF-tools platform: 24 tools, 255 converter pairs, AI chatbot, auth, premium tiers & payments
+- 🚀 I build real-world projects to learn by doing — **PDFKaro** (a PDF-tools platform) is one of my current builds, and many more projects are on the way
 - 🌱 Currently learning **DSA in Python**, gearing up on **Computer Networking**, and staying focused on the **GATE syllabus**. Other languages? Working knowledge — a little of each, depth is being built in Python first
 - 🎯 Goal: **Security-focused developer** — internships → GATE → big impact
 - 📫 Reach me: **gopalkumar7967184@gmail.com**
@@ -52,7 +52,6 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 - 🎯 **Ask me about:** Python, Networking, DBMS, GATE CS subjects
 - 🌱 **Currently learning:** DSA in Python, Computer Networking, GATE-focused core CS
-- 🏆 **CodeChef:** Advanced Data Structures course completed **14/14**
 - ⚡ **Fun fact:** I build PDF tools by day and release original Hindi songs on YouTube by night
 - 🤝 **Open to:** internships, collaboration and learning in public
 
@@ -67,7 +66,7 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 ▸ Computer Networking — gearing up, core GATE subject
 ▸ GATE CS Syllabus — my main focus across core subjects
 ▸ Database Management Systems — SQL, MySQL, design & optimisation
-▸ Building PDFKaro towards launch at pdfkaro.app
+▸ Building real-world projects and learning in public
 ```
 
 ---
@@ -111,7 +110,7 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 </div>
 
-> 💡 *PDFKaro is a private repo while it is being built for launch at **pdfkaro.app** — the product is very real, the code reveal comes at go-live.*
+> 💡 *This is just the beginning — I am a B.E. CSE Cybersecurity student (2025–2029) and many more projects will keep landing here.*
 
 <div align="center">
 
@@ -171,7 +170,6 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 <a href="mailto:gopalkumar7967184@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://www.youtube.com/@gopalkr."><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://www.linkedin.com/in/gopal-kumar-3444a0382/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a><a href="https://www.instagram.com/bhashavibes"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.codechef.com/users/cu_70077"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
 
 </div>
 
