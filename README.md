@@ -105,7 +105,7 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 |---|---|---|
 | 📄 **[PDFKaro](https://github.com/gopalesprit6-bit/pdfkaro)** | PDF tools platform (14 tools + universal converter) — convert, merge, split, compress + AI chatbot, Google OAuth, Premium plans & Razorpay payments | Node.js · PM2 · Razorpay · Gemini AI |
 <!-- AUTO-PROJECTS:START -->
-| 🛡️ **[CampusBites — Security Assessment](https://github.com/gopalesprit6-bit/CampusBites-Security-Assessment)** | Hands-on web security assessment project — finding & documenting real vulnerabilities | Web Security · OWASP |
+| 🛡️ **[CampusBites-Security-Assessment](https://github.com/gopalesprit6-bit/CampusBites-Security-Assessment)** | Web security assessment of the CampusBites platform — vulnerability discovery, documentation & remediation notes - OWASP-based | — |
 <!-- AUTO-PROJECTS:END -->
 | 📊 **Gradebook** | Student grade management project — currently in development, completing soon | Work in Progress |
 | 🧠 **Advanced Data Structures** | AVL, B-Trees, Heaps, Hashing, Graphs — learning & exam-grade notes | Python · DSA (learning) |
