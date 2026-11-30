@@ -19,6 +19,7 @@ jobs:
       - name: Refresh projects in README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROJECTS_TOKEN: ${{ secrets.AUTO_PROJECTS_TOKEN }}
           PROFILE_USERNAME: ${{ github.repository_owner }}
         run: python scripts/update_projects.py
       - name: Commit changes if any
