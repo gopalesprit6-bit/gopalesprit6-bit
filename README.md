@@ -8,7 +8,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOPAL%20KUMAR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/gopalesprit6-bit">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+PDFKaro+%E2%80%94+24%2B+PDF+Tools+%F0%9F%9A%80;DSA+%7C+Java+%7C+Node.js+%7C+Security;Chandigarh+University+%7C+Sem+3+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+PDFKaro+%E2%80%94+24%2B+PDF+Tools+%F0%9F%9A%80;DSA+in+Python+%7C+Networking+%7C+GATE+Focused;Chandigarh+University+%7C+Batch+2025%E2%80%932029+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 <img src="https://komarev.com/ghpvc/?username=gopalesprit6-bit&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 <a href="https://github.com/gopalesprit6-bit?tab=followers"><img src="https://img.shields.io/github/followers/gopalesprit6-bit?label=Followers&style=for-the-badge&color=blueviolet" alt="Followers"/></a>
 <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity"/>
-<img src="https://img.shields.io/badge/Student%20Pack-Applied-success?style=for-the-badge&logo=github" alt="Student Pack"/>
+<img src="https://img.shields.io/badge/Batch-2025--2029-blue?style=for-the-badge&logo=github" alt="Batch 2025-2029"/>
 
 </div>
 
@@ -30,18 +30,18 @@
 
 ```yaml
 name: Gopal Kumar
-degree: B.E. (Hons) CSE — Cybersecurity
+degree: B.E. (Hons) CSE — Cybersecurity (2025–2029)
 university: Chandigarh University, Mohali, Punjab
-currently: Semester 3 | Building, breaking & securing things
+batch: 2025–2029 | Building, breaking & securing things
 flagship_project: PDFKaro — 24+ online PDF tools (pdfkaro.app)
 preparing_for: [ University Exams, Internships, GATE CS & IT ]
-ask_me_about: [ DSA, Java, DBMS, Web Security ]
+ask_me_about: [ Python, Networking, DBMS, GATE CS subjects ]
 fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & editing, all AI 🎵"
 ```
 
 - 🔐 **Cybersecurity student** who loves understanding how systems break — so I can build them stronger
 - 🚀 **Builder of PDFKaro** — a full PDF-tools platform: 24 tools, 255 converter pairs, AI chatbot, auth, premium tiers & payments
-- 🌱 Currently sharpening **Advanced Data Structures, DBMS, Java (OOP) & Computer Architecture**
+- 🌱 Currently learning **DSA in Python**, gearing up on **Computer Networking**, and staying focused on the **GATE syllabus**. Other languages? Working knowledge — a little of each, depth is being built in Python first
 - 🎯 Goal: **Security-focused developer** — internships → GATE → big impact
 - 📫 Reach me: **gopalkumar7967184@gmail.com**
 
@@ -50,8 +50,8 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 <br>
 
-- 🎯 **Ask me about:** DSA, Java, SQL, DBMS, Web Security
-- 🌱 **Currently learning:** Advanced DSA, secure coding, full-stack with Node.js
+- 🎯 **Ask me about:** Python, Networking, DBMS, GATE CS subjects
+- 🌱 **Currently learning:** DSA in Python, Computer Networking, GATE-focused core CS
 - 🏆 **CodeChef:** Advanced Data Structures course completed **14/14**
 - ⚡ **Fun fact:** I build PDF tools by day and release original Hindi songs on YouTube by night
 - 🤝 **Open to:** internships, collaboration and learning in public
@@ -63,10 +63,10 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 ## 🧭 Currently Focused On
 
 ```text
-▸ Advanced Data Structures — AVL, B-Trees, Heaps, Hashing, Graphs
+▸ Data Structures & Algorithms — in Python (currently learning)
+▸ Computer Networking — gearing up, core GATE subject
+▸ GATE CS Syllabus — my main focus across core subjects
 ▸ Database Management Systems — SQL, MySQL, design & optimisation
-▸ Object-Oriented Programming in Java — OOP, JDBC, Swing
-▸ Web Security — OWASP Top 10, vulnerability assessment
 ▸ Building PDFKaro towards launch at pdfkaro.app
 ```
 
@@ -78,12 +78,16 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css&perline=7" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&perline=7" alt="Languages"/>
+*Honest level: Python is my main language right now — I am learning DSA in Python. The other languages are at a working-knowledge level, and my depth is being built Python-first.*
+**Current Focus**
+![Python DSA](https://img.shields.io/badge/🐍_DSA-Learning_in_Python-3776AB?style=flat-square)
+![Networking](https://img.shields.io/badge/🌐_Focus-Computer_Networks-0E75B6?style=flat-square)
+![GATE](https://img.shields.io/badge/🎯_Main_Focus-GATE_CS_Syllabus-FF6F00?style=flat-square)
 
 **Frameworks, Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,git,github,linux,vscode,firebase&perline=8" alt="Tools"/>
-
 <br/>
 
 ![Cybersecurity](https://img.shields.io/badge/🔐_Security-Web_Security_Assessment-FF0000?style=flat-square)
@@ -103,7 +107,7 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 |---|---|---|
 | 📄 **[PDFKaro](https://github.com/gopalesprit6-bit/pdfkaro)** | 24+ PDF tools platform — convert, merge, split, compress + AI chatbot, Google OAuth, Premium plans & Razorpay payments | Node.js · PM2 · Razorpay · Gemini AI |
 | 🛡️ **[CampusBites — Security Assessment](https://github.com/gopalesprit6-bit/CampusBites-Security-Assessment)** | Hands-on web security assessment project — finding & documenting real vulnerabilities | Web Security · OWASP |
-| 🧠 **Advanced Data Structures** | AVL, B-Trees, Heaps, Hashing, Graphs — implementations & exam-grade notes | C++ · Java · DSA |
+| 🧠 **Advanced Data Structures** | AVL, B-Trees, Heaps, Hashing, Graphs — learning & exam-grade notes | Python · DSA (learning) |
 
 </div>
 
