@@ -1,8 +1,3 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--        GOPAL KUMAR — GitHub Profile README (GOD LEVEL)          -->
-<!--  Repo name must be exactly: gopalesprit6-bit (same as username) -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOPAL%20KUMAR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%"/>
@@ -13,7 +8,7 @@
 
 <br/>
 
-[**About**](#️-about-me) · [**Skills**](#️-tech-stack--weapons) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats--the-god-board) · [**Connect**](#-connect-with-me)
+[**About**](#️-about-me) · [**Skills**](#️-tech-stack) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats) · [**Connect**](#-connect-with-me)
 
 <br/>
 
@@ -28,16 +23,8 @@
 
 ## 🙋‍♂️ About Me
 
-```yaml
-name: Gopal Kumar
-degree: B.E. (Hons) CSE — Cybersecurity (2025–2029)
-university: Chandigarh University, Mohali, Punjab
-batch: 2025–2029 | Building, breaking & securing things
-focus: Cybersecurity, core CS and building real-world projects
-preparing_for: [ University Exams, Internships, GATE CS & IT ]
-ask_me_about: [ Python, Networking, DBMS, GATE CS subjects ]
-fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & editing, all AI 🎵"
-```
+Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh University, Mohali (Batch 2025–2029). I like building things, breaking things (ethically), and understanding how systems work from the inside.
+
 
 - 🔐 **Cybersecurity student** who loves understanding how systems break — so I can build them stronger
 - 🚀 I build real-world projects to learn by doing — **PDFKaro** (a PDF-tools platform) is one of my current builds, and many more projects are on the way
@@ -71,15 +58,18 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 ---
 
-## 🛠️ Tech Stack & Weapons
+## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&perline=7" alt="Languages"/>
+
 *Honest level: Python is my main language right now — I am learning DSA in Python. The other languages are at a working-knowledge level, and my depth is being built Python-first.*
+
 **Current Focus**
+
 ![Python DSA](https://img.shields.io/badge/🐍_DSA-Learning_in_Python-3776AB?style=flat-square)
 ![Networking](https://img.shields.io/badge/🌐_Focus-Computer_Networks-0E75B6?style=flat-square)
 ![GATE](https://img.shields.io/badge/🎯_Main_Focus-GATE_CS_Syllabus-FF6F00?style=flat-square)
@@ -87,6 +77,7 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 **Frameworks, Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,git,github,linux,vscode,firebase&perline=8" alt="Tools"/>
+
 <br/>
 
 ![Cybersecurity](https://img.shields.io/badge/🔐_Security-Web_Security_Assessment-FF0000?style=flat-square)
@@ -120,20 +111,15 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 ---
 
-## 📊 GitHub Stats — The GOD Board
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gopalesprit6-bit&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10" alt="GitHub Stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopalesprit6-bit&layout=compact&theme=tokyonight&border_radius=10&langs_count=8" alt="Top Languages"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=gopalesprit6-bit&theme=tokyonight&border_radius=10" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=gopalesprit6-bit&theme=tokyonight&no-frame=true&margin-w=4&row=1" alt="Trophies"/>
 
 <br/>
 
@@ -169,7 +155,7 @@ fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & ed
 
 <a href="mailto:gopalkumar7967184@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://www.youtube.com/@gopalkr."><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://www.linkedin.com/in/gopal-kumar-3444a0382/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a><a href="https://www.instagram.com/bhashavibes"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.instagram.com/bhashavibes"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
