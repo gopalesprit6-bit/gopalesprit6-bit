@@ -138,6 +138,16 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 
 ---
 
+## 📈 Contribution Graph in 3D
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/gopalesprit6-bit/gopalesprit6-bit/main/profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D Contribution Graph"/>
+
+</div>
+
+---
+
 ## 🐍 Watch the Snake Eat My Contributions
 
 <div align="center">
