@@ -36,7 +36,7 @@ currently: Semester 3 | Building, breaking & securing things
 flagship_project: PDFKaro — 24+ online PDF tools (pdfkaro.app)
 preparing_for: [ University Exams, Internships, GATE CS & IT ]
 ask_me_about: [ DSA, Java, DBMS, Web Security ]
-fun_fact: "I run a YouTube channel with 50 original Hindi songs 🎵"
+fun_fact: "I run a YouTube channel of AI-made Hindi songs — lyrics, voice & editing, all AI 🎵"
 ```
 
 - 🔐 **Cybersecurity student** who loves understanding how systems break — so I can build them stronger
@@ -156,7 +156,7 @@ fun_fact: "I run a YouTube channel with 50 original Hindi songs 🎵"
 
 ## 🎵 Beyond Code
 
-- 🎤 **YouTube — Gopal Kumar** ([@gopalkr.](https://www.youtube.com/@gopalkr.)): 50 original Hindi songs, a new one every **Thursday**
+- 🎤 **YouTube — Gopal Kumar** ([@gopalkr.](https://www.youtube.com/@gopalkr.)): Original Hindi songs, a new one every **Thursday** — and the count keeps growing. Every song is fully AI-made: lyrics, voice & editing, all AI
 - 📸 **Instagram — [@bhashavibes](https://www.instagram.com/bhashavibes)**: Reels & language vibes
 - 🏏 Code, security labs, music — in that order, every day
 
