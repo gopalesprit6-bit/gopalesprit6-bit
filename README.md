@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=GOPAL%20KUMAR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:020617,50:0f2a43,100:0369a1&height=240&section=header&text=GOPAL%20KUMAR&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=B.E.%20CSE%20(Hons)%20Cybersecurity%20%7C%20Chandigarh%20University&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/gopalesprit6-bit">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+Projects+%26+Learning+in+Public+%F0%9F%9A%80;DSA+in+Python+%7C+Networking+%7C+GATE+Focused;Chandigarh+University+%7C+Batch+2025%E2%80%932029+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=B.E.+CSE+(Hons)+%E2%80%94+Cybersecurity+%F0%9F%94%90;Building+Projects+%26+Learning+in+Public+%F0%9F%9A%80;DSA+in+Python+%7C+Networking+%7C+GATE+Focused;Chandigarh+University+%7C+Batch+2025%E2%80%932029+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -64,26 +64,34 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&perline=7" alt="Languages"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-*Honest level: Python is my main language right now — I am learning DSA in Python. The other languages are at a working-knowledge level, and my depth is being built Python-first.*
+*Python is my main language right now — I am learning DSA in Python. The other languages are at a working-knowledge level, and my depth is being built Python-first.*
+
+**Frontend & Backend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 **Current Focus**
 
-![Python DSA](https://img.shields.io/badge/🐍_DSA-Learning_in_Python-3776AB?style=flat-square)
-![Networking](https://img.shields.io/badge/🌐_Focus-Computer_Networks-0E75B6?style=flat-square)
-![GATE](https://img.shields.io/badge/🎯_Main_Focus-GATE_CS_Syllabus-FF6F00?style=flat-square)
-
-**Frameworks, Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,git,github,linux,vscode,firebase&perline=8" alt="Tools"/>
-
-<br/>
-
-![Cybersecurity](https://img.shields.io/badge/🔐_Security-Web_Security_Assessment-FF0000?style=flat-square)
-![DSA](https://img.shields.io/badge/🧠_DSA-Advanced_Data_Structures-38BDF8?style=flat-square)
-![DBMS](https://img.shields.io/badge/🗄️_DBMS-SQL_&_Design-00758F?style=flat-square)
-![PM2](https://img.shields.io/badge/⚙️_Runtime-Node.js_+_PM2-339933?style=flat-square)
+![DSA in Python](https://img.shields.io/badge/DSA-Learning_in_Python-3776AB?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-Core_Focus-0E75B6?style=for-the-badge)
+![GATE](https://img.shields.io/badge/GATE-CS_Syllabus-FF6F00?style=for-the-badge)
 
 </div>
 
@@ -97,6 +105,7 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 |---|---|---|
 | 📄 **[PDFKaro](https://github.com/gopalesprit6-bit/pdfkaro)** | 24+ PDF tools platform — convert, merge, split, compress + AI chatbot, Google OAuth, Premium plans & Razorpay payments | Node.js · PM2 · Razorpay · Gemini AI |
 | 🛡️ **[CampusBites — Security Assessment](https://github.com/gopalesprit6-bit/CampusBites-Security-Assessment)** | Hands-on web security assessment project — finding & documenting real vulnerabilities | Web Security · OWASP |
+| 📊 **Gradebook** | Student grade management project — currently in development, completing soon | Work in Progress |
 | 🧠 **Advanced Data Structures** | AVL, B-Trees, Heaps, Hashing, Graphs — learning & exam-grade notes | Python · DSA (learning) |
 
 </div>
@@ -155,6 +164,7 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 
 <a href="mailto:gopalkumar7967184@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://www.youtube.com/@gopalkr."><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.linkedin.com/in/gopal-kumar-3444a0382"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/bhashavibes"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
