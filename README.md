@@ -104,6 +104,7 @@ Hi, I'm **Gopal Kumar**, a B.E. CSE (Hons) Cybersecurity student at Chandigarh U
 | Project | What it is | Stack |
 |---|---|---|
 <!-- AUTO-PROJECTS:START -->
+| 🐍 **[personal-ai-agent](https://github.com/gopalesprit6-bit/personal-ai-agent)** | A project I am building and learning from. | Python |
 | 🛡️ **[CampusBites-Security-Assessment](https://github.com/gopalesprit6-bit/CampusBites-Security-Assessment)** | Web security assessment of the CampusBites platform — vulnerability discovery, documentation & remediation notes - OWASP-based | — |
 | 🔒 **pdfkaro** | PDFKaro - PDF tools website (iLovePDF-style, own branding) | JavaScript · Private |
 | 🔒 **Gradebook** | A project I am building and learning from. | HTML · Private |
